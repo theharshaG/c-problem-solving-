@@ -1,0 +1,48 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+
+    char str1[100], str2[100];
+
+    int freq[26] = {0};
+
+    printf("Enter first string: ");
+    scanf("%s", str1);
+
+    printf("Enter second string: ");
+    scanf("%s", str2);
+
+    // Length check
+    if (strlen(str1) != strlen(str2)) {
+
+        printf("Not anagram\n");
+        return 0;
+    }
+
+    // Increase frequency
+    for (int i = 0; str1[i] != '\0'; i++) {
+
+        freq[str1[i] - 'a']++;
+    }
+
+    // Decrease frequency
+    for (int i = 0; str2[i] != '\0'; i++) {
+
+        freq[str2[i] - 'a']--;
+    }
+
+    // Check frequencies
+    for (int i = 0; i < 26; i++) {
+
+        if (freq[i] != 0) {
+
+            printf("Not anagram\n");
+            return 0;
+        }
+    }
+
+    printf("Anagram\n");
+
+    return 0;
+}
