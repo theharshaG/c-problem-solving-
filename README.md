@@ -21,26 +21,26 @@ These programs improve understanding of:
 # Programs Included
 ## 1. Missing Number in Array
 Finds the missing number from a sequence of numbers using the mathematical sum formula.
-# Concepts Used
+ Concepts Used
 *Arrays
 *Looping
 *Formula-based optimization
 *Arithmetic operations
 
 
-# Formula Used
+Formula Used
 n(n+1)2\frac{n(n+1)}{2}2n(n+1)​
 
-# 2. Anagram Checker
+## 2. Anagram Checker
 Checks whether two strings are anagrams using character frequency counting.
-# Concepts Used
+ Concepts Used
 *Strings
 *Arrays
 *Frequency counting
 *Character processing
 *String length comparison
 
-# Technologies Used
+ Technologies Used
 *C Programming Language
 *GCC Compiler
 *VS Code / CodeBlocks / Turbo C
@@ -56,13 +56,13 @@ Run
 
 # Sample Problems
 
-# Missing Number Example
+## Missing Number Example
 Input:
 1 2 3 5
 Output:
 Missing number: 4
 
-# Anagram Example
+## Anagram Example
 Input:
 listensilent
 Output:
